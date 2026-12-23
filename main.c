@@ -68,7 +68,6 @@ int main(int argc, char *argv[])
 
     }while(choice != 6);
     
-    
-
+    return 0;
 
 }
