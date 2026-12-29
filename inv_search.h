@@ -47,11 +47,24 @@ int get_index(char *word);
 
 int insert_main_node(mainnode_t **head, char *word, char *filename);
 
-int update_database(mainnode_t **head, char *word, char *filename);
+int update(mainnode_t **head, char *word, char *filename);
 
 int insert_sub_node(mainnode_t *m_temp, char *filename);
 
 void display_database(mainnode_t *arr[]);
 
+int search_database(mainnode_t *arr[]);
+
+int save_database(mainnode_t *arr[]);
+
+int validate_save_file(char *filename);
+
+int store_to_database(mainnode_t *arr[], char *filename);
+
+int update_database(flist **head, mainnode_t *arr[]);
+
+void delete_matching_files(flist **head, flist *update_list);
+
+int insert_update_file(flist **head, char *filename);
 
 #endif

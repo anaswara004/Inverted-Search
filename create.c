@@ -34,7 +34,7 @@ int create_database(flist **head, mainnode_t *arr[])
 
             else
             {
-                if(update_database(&arr[index], buffer, temp->filename)==FAILURE)
+                if(update(&arr[index], buffer, temp->filename)==FAILURE)
                 {
                     fclose(fptr);
                     return FAILURE;
@@ -102,7 +102,7 @@ int insert_main_node(mainnode_t **head, char *word, char *filename)
 }
 
 
-int update_database(mainnode_t **head, char *word, char *filename)
+int update(mainnode_t **head, char *word, char *filename)
 {
     mainnode_t *mtemp = *head;
 

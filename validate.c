@@ -50,6 +50,7 @@ void validate_file(flist **head, char *argv[])
 
 int check_file_extn(char *filename)
 {
+    //Check if file extension is ".txt"
     char *ptr=strrchr(filename,'.');
 
     if(ptr!= NULL && strcmp(ptr,".txt")==0)
