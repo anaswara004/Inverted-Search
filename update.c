@@ -32,8 +32,6 @@ int update_databse(mainnode_t *arr[])
     return SUCCESS;
 }
 
-
-
 int restore_database(mainnode_t *arr[], char *filename)
 {
     FILE *fptr=fopen(filename,"r");

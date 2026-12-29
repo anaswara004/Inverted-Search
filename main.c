@@ -62,7 +62,7 @@ int main(int argc, char *argv[])
             {
                if(search_database(arr)!=SUCCESS)
                {
-                printf("Error : Word not found.\n");
+                    printf("Error : Word not found.\n");
                }
                break;
             }
@@ -80,15 +80,15 @@ int main(int argc, char *argv[])
                     break;
                 }
 
-                
+
                if(update_database(&head,arr)==SUCCESS)
                {
-                update_flag=1;
-                printf("Database updated successfully.\n");
+                    update_flag=1;
+                    printf("Database updated successfully.\n");
                }
                else
                {
-                printf("Error : Database updation failed.\n");
+                    printf("Error : Database updation failed.\n");
                }
                break;
             }
@@ -97,11 +97,11 @@ int main(int argc, char *argv[])
             {
                if(save_database(arr)==SUCCESS)
                {
-                printf("Database saved successfully.\n");
+                    printf("Database saved successfully.\n");
                }
                else
                {
-                 printf("Error : Saving failed.\n");
+                    printf("Error : Saving failed.\n");
                }
                break;
             }
